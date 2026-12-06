@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rastreo de Envíos | NimbusCR Soluciones Logísticas</title>
+<meta name="description" content="NimbusCR: transporte de carga y rastreo de envíos en Costa Rica.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="index.html">Nimbus<span>CR</span></a>
+<button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav aria-label="Principal"><ul id="lista">
+<li><a href="index.html">Inicio</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="rastreo.html" aria-current="page">Rastreo</a></li>
+<li><a href="contacto.html">Cotización</a></li>
+</ul></nav></div></header>
+<main><h1>Rastreo de envíos</h1><p>Ingrese su código de guía. Códigos de prueba: <strong>NCR-1001</strong>, <strong>NCR-1002</strong>, <strong>NCR-1003</strong>.</p>
+<form id="f-rastreo"><label for="codigo">Código de guía</label><input id="codigo" required maxlength="20" placeholder="NCR-1001"><p><button class="btn p" type="submit">Rastrear</button></p></form>
+<div id="resultado" class="msg" aria-live="polite"></div></main>
+<footer><p>© 2026 NimbusCR Soluciones Logísticas · San José, Costa Rica · Proyecto académico UNED (contenido simulado)</p></footer>
+<script src="js/main.js"></script>
+</body></html>
